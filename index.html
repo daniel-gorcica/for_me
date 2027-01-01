@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Knihovna — seznam knih</title>
+    <link rel="stylesheet" href="./books/static/books/style.css">
+    <script src="./script.js" defer></script>
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="./">
+                <span class="brand-mark" aria-hidden="true">K</span>
+                <span>Knihovna<span class="brand-period">.</span></span>
+            </a>
+            <span class="header-note">Maturitní četba</span>
+        </header>
+
+        <main>
+            <section class="intro">
+                <div>
+                    <p class="eyebrow">Můj čtenářský seznam</p>
+                    <h1>Knihy, které <em>stojí za přečtení.</em></h1>
+                    <p class="intro-copy">Přehled titulů a jejich autorů na jednom místě.</p>
+                </div>
+                <div class="book-count" aria-label="Počet knih v seznamu">
+                    <strong id="book-count">0</strong>
+                    <span>knih v seznamu</span>
+                </div>
+            </section>
+
+            <div class="content-grid">
+                <section class="panel add-panel">
+                    <div class="panel-heading">
+                        <span class="panel-icon" aria-hidden="true">+</span>
+                        <div>
+                            <p class="eyebrow">Rozšiř svou knihovnu</p>
+                            <h2>Přidat knihu</h2>
+                        </div>
+                    </div>
+                    <form id="book-form" class="book-form">
+                        <div class="field">
+                            <label for="book-title">Název knihy</label>
+                            <input id="book-title" name="title" type="text" maxlength="200" placeholder="Např. Malý princ" required>
+                        </div>
+                        <div class="field">
+                            <label for="book-author">Autor</label>
+                            <input id="book-author" name="author" type="text" maxlength="200" placeholder="Např. Antoine de Saint-Exupéry" required>
+                        </div>
+                        <button class="add-button" type="submit">
+                            <span aria-hidden="true">+</span>
+                            Přidat do seznamu
+                        </button>
+                    </form>
+                    <p class="form-note">Knihy se ukládají jen v tomto prohlížeči.</p>
+                </section>
+
+                <section class="panel library-panel">
+                    <div class="library-heading">
+                        <div>
+                            <p class="eyebrow">Tvoje sbírka</p>
+                            <h2>Seznam knih</h2>
+                        </div>
+                        <span class="list-count"><span id="list-count">0</span> <span>celkem</span></span>
+                    </div>
+                    <ol id="book-list" class="book-list" aria-live="polite"></ol>
+                </section>
+            </div>
+        </main>
+
+        <footer class="site-footer">Všechny tvoje knihy přehledně na jednom místě.</footer>
+    </div>
+</body>
+</html>

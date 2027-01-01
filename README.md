@@ -43,3 +43,10 @@ neukládá do GitHubu; existující knihy se vytvoří migrací.
 Soubor `.gitignore` vylučuje lokální databázi, prostředí Pythonu a `.env`.
 Před zveřejněním zkontroluj `git status` a nikdy do repozitáře nevkládej
 tajný klíč ani lokální databázi.
+
+### GitHub Pages
+
+Kořenový `index.html` je statická verze webu určená pro GitHub Pages. Přidané
+a odebrané knihy se ukládají do `localStorage` daného prohlížeče; nesynchronizují
+se mezi zařízeními ani návštěvníky. Django aplikace v této složce se na GitHub
+Pages nespouští.
